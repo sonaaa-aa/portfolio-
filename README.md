@@ -17,5 +17,5 @@ I am a BCA student interested in web development, content writing, and video edi
 To become a skilled developer and freelancer while completing my degree.
 
 ## 📫 Contact
-- Email: your email here
+- Email: sonasaju246@gmail.com
 - GitHub: https://github.com/sonabca
